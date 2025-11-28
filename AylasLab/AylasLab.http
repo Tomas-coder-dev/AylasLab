@@ -1,0 +1,6 @@
+@AylasLab_HostAddress = http://localhost:5182
+
+GET {{AylasLab_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
